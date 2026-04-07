@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff0f5;
+  color: #4b2e2e;
+}
+
+/* LAYOUT */
+html,
+body {
+  height: 100%;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #ffc0cb;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  border-bottom: 1px solid #f8a5c2;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #6d214f;
+  font-weight: 500;
+}
+
+/* HEADINGS */
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  color: #b33939;
+}
+
+h2 {
+  color: #6d214f;
+}
+
+/* GENERAL */
+div {
+  padding: 15px;
+  text-align: center;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #ff6b81;
+  color: white;
+  cursor: pointer;
+}
+
+/* INPUT */
+input,
+textarea {
+  padding: 10px;
+  margin: 10px;
+  width: 80%;
+  border-radius: 8px;
+  border: 1px solid #f8a5c2;
+  background: #fff;
+}
+
+/* COMMON CARD */
+.card,
+.contact-card,
+.timeline-item,
+.user-card,
+.skill-card,
+.weather-card,
+.home-card,
+.mini-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px auto;
+  box-shadow: 0 4px 10px rgba(255, 182, 193, 0.3);
+  max-width: 400px;
+}
+
+/* HOME */
+.home-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.home-extra {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.tagline {
+  color: #ff6b81;
+}
+
+/* CONTACT */
+.contact {
+  max-width: 450px;
+  margin: auto;
+}
+
+/* CONTACT ROW (CLEAN ALIGNMENT) */
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-start;
+  padding: 6px 5px;
+}
+
+.contact-row span {
+  font-size: 18px;
+}
+
+.contact-row p {
+  margin: 0;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* EDUCATION */
+.timeline {
+  border-left: 2px solid #ff6b81;
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+.timeline-item {
+  position: relative;
+  text-align: left;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -11px;
+  top: 20px;
+  width: 14px;
+  height: 14px;
+  background: #ff6b81;
+  border-radius: 50%;
+}
+
+/* SKILLS */
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  margin: 20px;
+}
+
+/* USERS */
+.users {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* WEATHER */
+.weather-card {
+  margin-top: 20px;
+}
+
+/* FOOTER */
+.footer {
+  background: #ffc0cb;
+  text-align: center;
+  padding: 15px;
+  color: #6d214f;
+  border-top: 1px solid #f8a5c2;
+}
+
+.footer-links {
+  margin: 10px 0;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #6d214f;
+  font-size: 14px;
+}
+
+.footer-credit {
+  font-size: 13px;
+  color: #a55eea;
+}
